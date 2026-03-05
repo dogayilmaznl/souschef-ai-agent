@@ -1,0 +1,69 @@
+{
+  "rec_name": "Overnight Oats",
+  "description": "A simple and healthy breakfast recipe made with oats, milk, yogurt, and honey.",
+  "vars": [
+    {
+      "var_name": "Default",
+      "servings": 2,
+      "ingredients": [
+        {
+          "name": "oats",
+          "quantity": "1/2",
+          "unit": "cup",
+          "notes": ""
+        },
+        {
+          "name": "milk",
+          "quantity": "1/2",
+          "unit": "cup",
+          "notes": ""
+        },
+        {
+          "name": "yogurt",
+          "quantity": "1/4",
+          "unit": "cup",
+          "notes": ""
+        },
+        {
+          "name": "honey",
+          "quantity": "1",
+          "unit": "teaspoon",
+          "notes": ""
+        },
+        {
+          "name": "berries",
+          "quantity": "",
+          "unit": "",
+          "notes": "Optional"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "instructions": "Add oats, milk, and yogurt to a jar.",
+          "duration_sec": 0
+        },
+        {
+          "order": 2,
+          "instructions": "Stir well.",
+          "duration_sec": 0
+        },
+        {
+          "order": 3,
+          "instructions": "Add honey and stir again.",
+          "duration_sec": 0
+        },
+        {
+          "order": 4,
+          "instructions": "Cover and refrigerate overnight.",
+          "duration_sec": 7200
+        },
+        {
+          "order": 5,
+          "instructions": "Serve cold, add berries if using.",
+          "duration_sec": 0
+        }
+      ]
+    }
+  ]
+}

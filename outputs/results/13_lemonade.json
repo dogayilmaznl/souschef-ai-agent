@@ -1,0 +1,68 @@
+{
+  "rec_name": "Fresh Lemonade",
+  "description": "A refreshing summer drink made with lemons, sugar, and water.",
+  "vars": [
+    {
+      "var_name": "Default",
+      "servings": 2,
+      "ingredients": [
+        {
+          "name": "Lemons",
+          "quantity": "2",
+          "unit": "lemons",
+          "notes": ""
+        },
+        {
+          "name": "Sugar",
+          "quantity": "3 tablespoons",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "Cold Water",
+          "quantity": "3 cups",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "Ice",
+          "quantity": "optional",
+          "unit": "",
+          "notes": "Add ice for a colder drink."
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "instructions": "Squeeze the lemons into a jug.",
+          "duration_sec": 0
+        },
+        {
+          "order": 2,
+          "instructions": "Add sugar and stir.",
+          "duration_sec": 0
+        },
+        {
+          "order": 3,
+          "instructions": "Add cold water and mix well.",
+          "duration_sec": 0
+        },
+        {
+          "order": 4,
+          "instructions": "Taste and adjust sugar.",
+          "duration_sec": 0
+        },
+        {
+          "order": 5,
+          "instructions": "Add ice if using.",
+          "duration_sec": 0
+        },
+        {
+          "order": 6,
+          "instructions": "Serve cold.",
+          "duration_sec": 0
+        }
+      ]
+    }
+  ]
+}

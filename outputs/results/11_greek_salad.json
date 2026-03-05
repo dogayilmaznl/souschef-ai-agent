@@ -1,0 +1,103 @@
+{
+  "rec_name": "Greek Salad",
+  "description": "A classic Greek salad made with tomatoes, cucumber, red onion, feta cheese, olives, olive oil, vinegar, salt, and oregano.",
+  "vars": [
+    {
+      "var_name": "Default",
+      "servings": 2,
+      "ingredients": [
+        {
+          "name": "Tomatoes",
+          "quantity": "2",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "Cucumber",
+          "quantity": "1",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "Red Onion",
+          "quantity": "1/2",
+          "unit": "onion",
+          "notes": ""
+        },
+        {
+          "name": "Feta Cheese",
+          "quantity": "100g",
+          "unit": "g",
+          "notes": ""
+        },
+        {
+          "name": "Olives",
+          "quantity": "10",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "Olive Oil",
+          "quantity": "2 tablespoons",
+          "unit": "tablespoons",
+          "notes": ""
+        },
+        {
+          "name": "Vinegar",
+          "quantity": "1 tablespoon",
+          "unit": "tablespoons",
+          "notes": ""
+        },
+        {
+          "name": "Salt",
+          "quantity": "",
+          "unit": "",
+          "notes": "to taste"
+        },
+        {
+          "name": "Oregano",
+          "quantity": "",
+          "unit": "",
+          "notes": "to taste"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "instructions": "Chop tomatoes and cucumber.",
+          "duration_sec": 120
+        },
+        {
+          "order": 2,
+          "instructions": "Slice the red onion thinly.",
+          "duration_sec": 60
+        },
+        {
+          "order": 3,
+          "instructions": "Add vegetables to a bowl.",
+          "duration_sec": 0
+        },
+        {
+          "order": 4,
+          "instructions": "Add feta and olives.",
+          "duration_sec": 0
+        },
+        {
+          "order": 5,
+          "instructions": "Mix olive oil, vinegar, salt, and oregano.",
+          "duration_sec": 30
+        },
+        {
+          "order": 6,
+          "instructions": "Pour dressing over salad and toss.",
+          "duration_sec": 0
+        },
+        {
+          "order": 7,
+          "instructions": "Serve.",
+          "duration_sec": 0
+        }
+      ]
+    }
+  ]
+}

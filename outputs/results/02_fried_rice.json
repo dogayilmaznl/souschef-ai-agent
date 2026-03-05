@@ -1,0 +1,113 @@
+{
+  "rec_name": "Vegetable Fried Rice",
+  "description": "A simple and flavorful Chinese-inspired dish made with cooked rice, vegetables, and seasonings.",
+  "vars": [
+    {
+      "var_name": "Vegetable Fried Rice",
+      "servings": 2,
+      "ingredients": [
+        {
+          "name": "cooked rice",
+          "quantity": "2 cups",
+          "unit": "cups",
+          "notes": ""
+        },
+        {
+          "name": "carrot",
+          "quantity": "1",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "frozen peas",
+          "quantity": "1/2 cup",
+          "unit": "cup",
+          "notes": ""
+        },
+        {
+          "name": "eggs",
+          "quantity": "2",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "soy sauce",
+          "quantity": "2 tablespoons",
+          "unit": "tablespoons",
+          "notes": ""
+        },
+        {
+          "name": "vegetable oil",
+          "quantity": "1 tablespoon",
+          "unit": "tablespoon",
+          "notes": ""
+        },
+        {
+          "name": "garlic",
+          "quantity": "1 clove",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "Salt",
+          "quantity": "",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "Black pepper",
+          "quantity": "",
+          "unit": "",
+          "notes": ""
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "instructions": "Heat the oil in a large pan over medium heat.",
+          "duration_sec": 0
+        },
+        {
+          "order": 2,
+          "instructions": "Add minced garlic and cook for 30 seconds.",
+          "duration_sec": 30
+        },
+        {
+          "order": 3,
+          "instructions": "Add diced carrot and cook for 3 minutes.",
+          "duration_sec": 180
+        },
+        {
+          "order": 4,
+          "instructions": "Add peas and cook for 2 minutes.",
+          "duration_sec": 120
+        },
+        {
+          "order": 5,
+          "instructions": "Push vegetables to one side and scramble the eggs in the same pan.",
+          "duration_sec": 0
+        },
+        {
+          "order": 6,
+          "instructions": "Add cooked rice and mix everything together.",
+          "duration_sec": 0
+        },
+        {
+          "order": 7,
+          "instructions": "Add soy sauce, salt, and black pepper.",
+          "duration_sec": 0
+        },
+        {
+          "order": 8,
+          "instructions": "Cook for 2 minutes while stirring.",
+          "duration_sec": 120
+        },
+        {
+          "order": 9,
+          "instructions": "Serve hot.",
+          "duration_sec": 0
+        }
+      ]
+    }
+  ]
+}

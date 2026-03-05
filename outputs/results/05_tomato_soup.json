@@ -1,0 +1,91 @@
+{
+  "rec_name": "Simple Tomato Soup",
+  "description": "A classic and simple tomato soup recipe.",
+  "vars": [
+    {
+      "var_name": "Default",
+      "servings": 2,
+      "ingredients": [
+        {
+          "name": "olive oil",
+          "quantity": "1",
+          "unit": "tablespoon",
+          "notes": ""
+        },
+        {
+          "name": "onion",
+          "quantity": "1",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "garlic",
+          "quantity": "2",
+          "unit": "cloves",
+          "notes": ""
+        },
+        {
+          "name": "chopped tomatoes",
+          "quantity": "1",
+          "unit": "can",
+          "notes": ""
+        },
+        {
+          "name": "vegetable stock",
+          "quantity": "2",
+          "unit": "cups",
+          "notes": ""
+        },
+        {
+          "name": "salt",
+          "quantity": "to taste",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "pepper",
+          "quantity": "to taste",
+          "unit": "",
+          "notes": ""
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "instructions": "Heat olive oil in a pot.",
+          "duration_sec": 0
+        },
+        {
+          "order": 2,
+          "instructions": "Add chopped onion and cook for 5 minutes.",
+          "duration_sec": 300
+        },
+        {
+          "order": 3,
+          "instructions": "Add minced garlic and cook for 1 minute.",
+          "duration_sec": 60
+        },
+        {
+          "order": 4,
+          "instructions": "Add tomatoes and stock.",
+          "duration_sec": 0
+        },
+        {
+          "order": 5,
+          "instructions": "Simmer for 15 minutes.",
+          "duration_sec": 900
+        },
+        {
+          "order": 6,
+          "instructions": "Blend until smooth.",
+          "duration_sec": 0
+        },
+        {
+          "order": 7,
+          "instructions": "Season with salt and pepper.",
+          "duration_sec": 0
+        }
+      ]
+    }
+  ]
+}

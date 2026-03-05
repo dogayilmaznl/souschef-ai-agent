@@ -1,0 +1,96 @@
+{
+  "rec_name": "Classic Pancakes",
+  "description": "A classic fluffy homemade breakfast recipe for pancakes.",
+  "vars": [
+    {
+      "var_name": "Default",
+      "servings": 2,
+      "ingredients": [
+        {
+          "name": "flour",
+          "quantity": "1 cup",
+          "unit": "cup",
+          "notes": ""
+        },
+        {
+          "name": "sugar",
+          "quantity": "1 tablespoon",
+          "unit": "tablespoon",
+          "notes": ""
+        },
+        {
+          "name": "baking powder",
+          "quantity": "1 teaspoon",
+          "unit": "teaspoon",
+          "notes": ""
+        },
+        {
+          "name": "milk",
+          "quantity": "1 cup",
+          "unit": "cup",
+          "notes": ""
+        },
+        {
+          "name": "egg",
+          "quantity": "1",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "butter",
+          "quantity": "1 tablespoon",
+          "unit": "tablespoon",
+          "notes": "melted"
+        },
+        {
+          "name": "salt",
+          "quantity": "Pinch",
+          "unit": "",
+          "notes": ""
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "instructions": "In a bowl mix flour, sugar, baking powder, and salt.",
+          "duration_sec": 0
+        },
+        {
+          "order": 2,
+          "instructions": "In another bowl whisk the egg and milk.",
+          "duration_sec": 0
+        },
+        {
+          "order": 3,
+          "instructions": "Add the wet ingredients to the dry ingredients and mix.",
+          "duration_sec": 0
+        },
+        {
+          "order": 4,
+          "instructions": "Stir in the melted butter.",
+          "duration_sec": 0
+        },
+        {
+          "order": 5,
+          "instructions": "Heat a pan over medium heat.",
+          "duration_sec": 0
+        },
+        {
+          "order": 6,
+          "instructions": "Pour batter into the pan and cook for 2 minutes.",
+          "duration_sec": 120
+        },
+        {
+          "order": 7,
+          "instructions": "Flip and cook for another 1 minute.",
+          "duration_sec": 60
+        },
+        {
+          "order": 8,
+          "instructions": "Serve warm.",
+          "duration_sec": 0
+        }
+      ]
+    }
+  ]
+}

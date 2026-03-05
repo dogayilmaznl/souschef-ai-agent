@@ -1,0 +1,63 @@
+{
+  "rec_name": "Pesto Pasta",
+  "description": "Classic Italian dish made with basil pesto and pasta.",
+  "vars": [
+    {
+      "var_name": "Default",
+      "servings": 2,
+      "ingredients": [
+        {
+          "name": "pasta",
+          "quantity": "200g",
+          "unit": "g",
+          "notes": ""
+        },
+        {
+          "name": "pesto",
+          "quantity": "3 tablespoons",
+          "unit": "tablespoons",
+          "notes": ""
+        },
+        {
+          "name": "salt",
+          "quantity": "to taste",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "water",
+          "quantity": "as needed",
+          "unit": "",
+          "notes": ""
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "instructions": "Boil water and add salt.",
+          "duration_sec": 120
+        },
+        {
+          "order": 2,
+          "instructions": "Cook pasta for 10 minutes.",
+          "duration_sec": 600
+        },
+        {
+          "order": 3,
+          "instructions": "Drain pasta.",
+          "duration_sec": 0
+        },
+        {
+          "order": 4,
+          "instructions": "Mix pasta with pesto.",
+          "duration_sec": 0
+        },
+        {
+          "order": 5,
+          "instructions": "Serve.",
+          "duration_sec": 0
+        }
+      ]
+    }
+  ]
+}
