@@ -4,7 +4,7 @@ from pydantic import BaseModel
 
 class IngredientComponent(BaseModel):
     name: str
-    quantity: str
+    quantity: str | int
     unit: str
     notes: str
 
