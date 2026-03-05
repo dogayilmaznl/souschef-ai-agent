@@ -1,0 +1,80 @@
+{
+  "rec_name": "Guacamole",
+  "description": "A classic Mexican dip made from avocados, lime juice, and spices.",
+  "vars": [
+    {
+      "var_name": "Default",
+      "servings": 2,
+      "ingredients": [
+        {
+          "name": "Avocados",
+          "quantity": "2",
+          "unit": "ripe",
+          "notes": "Choose ripe avocados for the best flavor."
+        },
+        {
+          "name": "Lime",
+          "quantity": "1/2",
+          "unit": "cup",
+          "notes": "Finely squeeze the lime juice into the bowl."
+        },
+        {
+          "name": "Onion",
+          "quantity": "1/4",
+          "unit": "cup",
+          "notes": "Finely chop the onion before adding it to the bowl."
+        },
+        {
+          "name": "Tomato",
+          "quantity": "1",
+          "unit": "medium",
+          "notes": "Dice the tomato before adding it to the bowl."
+        },
+        {
+          "name": "Salt",
+          "quantity": "to taste",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "Chili Flakes",
+          "quantity": "Optional",
+          "unit": "",
+          "notes": ""
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "instructions": "Mash avocados in a bowl.",
+          "duration_sec": 30
+        },
+        {
+          "order": 2,
+          "instructions": "Add chopped onion and diced tomato.",
+          "duration_sec": 30
+        },
+        {
+          "order": 3,
+          "instructions": "Squeeze lime juice into the bowl.",
+          "duration_sec": 10
+        },
+        {
+          "order": 4,
+          "instructions": "Add salt and mix.",
+          "duration_sec": 10
+        },
+        {
+          "order": 5,
+          "instructions": "Taste and adjust seasoning.",
+          "duration_sec": 10
+        },
+        {
+          "order": 6,
+          "instructions": "Serve immediately.",
+          "duration_sec": 0
+        }
+      ]
+    }
+  ]
+}

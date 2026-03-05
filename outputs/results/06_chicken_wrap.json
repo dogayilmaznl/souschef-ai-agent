@@ -1,0 +1,81 @@
+{
+  "rec_name": "Chicken Wrap",
+  "description": "A simple and delicious wrap made with chicken, lettuce, and yogurt sauce.",
+  "vars": [
+    {
+      "var_name": "Standard",
+      "servings": 2,
+      "ingredients": [
+        {
+          "name": "tortilla",
+          "quantity": "1",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "cooked chicken",
+          "quantity": "100g",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "lettuce",
+          "quantity": "2",
+          "unit": "leaves",
+          "notes": ""
+        },
+        {
+          "name": "yogurt",
+          "quantity": "2",
+          "unit": "tablespoons",
+          "notes": ""
+        },
+        {
+          "name": "mustard",
+          "quantity": "1",
+          "unit": "teaspoon",
+          "notes": ""
+        },
+        {
+          "name": "Salt",
+          "quantity": "",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "Pepper",
+          "quantity": "",
+          "unit": "",
+          "notes": ""
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "instructions": "Mix yogurt and mustard in a bowl.",
+          "duration_sec": 30
+        },
+        {
+          "order": 2,
+          "instructions": "Add salt and pepper.",
+          "duration_sec": 10
+        },
+        {
+          "order": 3,
+          "instructions": "Place lettuce and chicken on the tortilla.",
+          "duration_sec": 0
+        },
+        {
+          "order": 4,
+          "instructions": "Drizzle sauce over the filling.",
+          "duration_sec": 0
+        },
+        {
+          "order": 5,
+          "instructions": "Roll the wrap and serve.",
+          "duration_sec": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "rec_name": "Scrambled Eggs",
+  "description": "A simple breakfast recipe",
+  "vars": [
+    {
+      "var_name": "Default",
+      "servings": 2,
+      "ingredients": [
+        {
+          "name": "eggs",
+          "quantity": "2",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "milk",
+          "quantity": "1",
+          "unit": "tablespoon",
+          "notes": ""
+        },
+        {
+          "name": "butter",
+          "quantity": "1",
+          "unit": "tablespoon",
+          "notes": ""
+        },
+        {
+          "name": "salt",
+          "quantity": "to taste",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "pepper",
+          "quantity": "to taste",
+          "unit": "",
+          "notes": ""
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "instructions": "Crack eggs into a bowl and add milk.",
+          "duration_sec": 0
+        },
+        {
+          "order": 2,
+          "instructions": "Whisk until combined.",
+          "duration_sec": 0
+        },
+        {
+          "order": 3,
+          "instructions": "Melt butter in a pan over low heat.",
+          "duration_sec": 0
+        },
+        {
+          "order": 4,
+          "instructions": "Add eggs and stir gently.",
+          "duration_sec": 0
+        },
+        {
+          "order": 5,
+          "instructions": "Cook until softly set.",
+          "duration_sec": 0
+        },
+        {
+          "order": 6,
+          "instructions": "Season with salt and pepper.",
+          "duration_sec": 0
+        },
+        {
+          "order": 7,
+          "instructions": "Serve immediately.",
+          "duration_sec": 0
+        }
+      ]
+    }
+  ]
+}

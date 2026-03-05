@@ -1,0 +1,80 @@
+{
+  "rec_name": "Roasted Vegetables",
+  "description": "A simple recipe for roasted vegetables.",
+  "vars": [
+    {
+      "var_name": "Roasted Vegetables",
+      "servings": 2,
+      "ingredients": [
+        {
+          "name": "carrots",
+          "quantity": "2",
+          "unit": "each",
+          "notes": ""
+        },
+        {
+          "name": "zucchini",
+          "quantity": "1",
+          "unit": "each",
+          "notes": ""
+        },
+        {
+          "name": "bell pepper",
+          "quantity": "1",
+          "unit": "each",
+          "notes": ""
+        },
+        {
+          "name": "olive oil",
+          "quantity": "1",
+          "unit": "tablespoons",
+          "notes": ""
+        },
+        {
+          "name": "salt",
+          "quantity": "",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "pepper",
+          "quantity": "",
+          "unit": "",
+          "notes": ""
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "instructions": "Preheat oven to 200\u00b0C.",
+          "duration_sec": 0
+        },
+        {
+          "order": 2,
+          "instructions": "Cut vegetables into bite-size pieces.",
+          "duration_sec": 0
+        },
+        {
+          "order": 3,
+          "instructions": "Toss vegetables with olive oil, salt, and pepper.",
+          "duration_sec": 0
+        },
+        {
+          "order": 4,
+          "instructions": "Spread on a baking tray.",
+          "duration_sec": 0
+        },
+        {
+          "order": 5,
+          "instructions": "Roast for 20 minutes or until tender.",
+          "duration_sec": 1200
+        },
+        {
+          "order": 6,
+          "instructions": "Serve.",
+          "duration_sec": 0
+        }
+      ]
+    }
+  ]
+}

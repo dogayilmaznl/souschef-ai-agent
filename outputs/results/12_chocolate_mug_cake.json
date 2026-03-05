@@ -1,0 +1,92 @@
+{
+  "rec_name": "Chocolate Mug Cake",
+  "description": "A quick and delicious chocolate cake made in a microwave-safe mug.",
+  "vars": [
+    {
+      "var_name": "Default",
+      "servings": 1,
+      "ingredients": [
+        {
+          "name": "flour",
+          "quantity": "4",
+          "unit": "tablespoons",
+          "notes": ""
+        },
+        {
+          "name": "sugar",
+          "quantity": "3",
+          "unit": "tablespoons",
+          "notes": ""
+        },
+        {
+          "name": "cocoa powder",
+          "quantity": "2",
+          "unit": "tablespoons",
+          "notes": ""
+        },
+        {
+          "name": "baking powder",
+          "quantity": "0.25",
+          "unit": "teaspoon",
+          "notes": ""
+        },
+        {
+          "name": "milk",
+          "quantity": "3",
+          "unit": "tablespoons",
+          "notes": ""
+        },
+        {
+          "name": "vegetable oil",
+          "quantity": "2",
+          "unit": "tablespoons",
+          "notes": ""
+        },
+        {
+          "name": "vanilla extract",
+          "quantity": "0.25",
+          "unit": "teaspoon",
+          "notes": ""
+        },
+        {
+          "name": "salt",
+          "quantity": "pinch",
+          "unit": "",
+          "notes": ""
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "instructions": "Mix all dry ingredients in a mug.",
+          "duration_sec": 0
+        },
+        {
+          "order": 2,
+          "instructions": "Add milk, oil, and vanilla.",
+          "duration_sec": 0
+        },
+        {
+          "order": 3,
+          "instructions": "Stir until smooth.",
+          "duration_sec": 0
+        },
+        {
+          "order": 4,
+          "instructions": "Microwave for 1 minute 15 seconds.",
+          "duration_sec": 75
+        },
+        {
+          "order": 5,
+          "instructions": "Let it cool for 1 minute.",
+          "duration_sec": 60
+        },
+        {
+          "order": 6,
+          "instructions": "Eat warm.",
+          "duration_sec": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "rec_name": "Shakshuka",
+  "description": "North African dish of eggs poached in a spicy tomato sauce.",
+  "vars": [
+    {
+      "var_name": "Default",
+      "servings": 2,
+      "ingredients": [
+        {
+          "name": "olive oil",
+          "quantity": "1",
+          "unit": "tablespoon",
+          "notes": ""
+        },
+        {
+          "name": "onion",
+          "quantity": "1",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "bell pepper",
+          "quantity": "1",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "garlic",
+          "quantity": "2",
+          "unit": "cloves",
+          "notes": ""
+        },
+        {
+          "name": "tomatoes",
+          "quantity": "1",
+          "unit": "can",
+          "notes": "Use a 14-ounce can of tomatoes"
+        },
+        {
+          "name": "eggs",
+          "quantity": "2",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "Salt",
+          "quantity": "",
+          "unit": "",
+          "notes": ""
+        },
+        {
+          "name": "Pepper",
+          "quantity": "",
+          "unit": "",
+          "notes": ""
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "instructions": "Heat oil in a pan.",
+          "duration_sec": 0
+        },
+        {
+          "order": 2,
+          "instructions": "Cook chopped onion and pepper for 5 minutes.",
+          "duration_sec": 300
+        },
+        {
+          "order": 3,
+          "instructions": "Add garlic for 1 minute.",
+          "duration_sec": 60
+        },
+        {
+          "order": 4,
+          "instructions": "Add tomatoes and simmer for 10 minutes.",
+          "duration_sec": 600
+        },
+        {
+          "order": 5,
+          "instructions": "Make two small wells and crack in the eggs.",
+          "duration_sec": 0
+        },
+        {
+          "order": 6,
+          "instructions": "Cover and cook for 5 minutes.",
+          "duration_sec": 300
+        },
+        {
+          "order": 7,
+          "instructions": "Season and serve",
+          "duration_sec": 0
+        }
+      ]
+    }
+  ]
+}

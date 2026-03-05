@@ -1,0 +1,80 @@
+{
+  "rec_name": "Simple Salad",
+  "description": "A simple salad recipe for a quick and healthy meal.",
+  "vars": [
+    {
+      "var_name": "Simple Salad",
+      "servings": 2,
+      "ingredients": [
+        {
+          "name": "lettuce",
+          "quantity": "2 cups",
+          "unit": "cups",
+          "notes": ""
+        },
+        {
+          "name": "cucumber",
+          "quantity": "1",
+          "unit": "each",
+          "notes": ""
+        },
+        {
+          "name": "tomato",
+          "quantity": "1",
+          "unit": "each",
+          "notes": ""
+        },
+        {
+          "name": "olive oil",
+          "quantity": "1 tablespoon",
+          "unit": "tablespoons",
+          "notes": ""
+        },
+        {
+          "name": "lemon",
+          "quantity": "1/2",
+          "unit": "lemons",
+          "notes": ""
+        },
+        {
+          "name": "Salt",
+          "quantity": "to taste",
+          "unit": "",
+          "notes": ""
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "instructions": "Chop cucumber and tomato.",
+          "duration_sec": 60
+        },
+        {
+          "order": 2,
+          "instructions": "Add lettuce to a bowl.",
+          "duration_sec": 0
+        },
+        {
+          "order": 3,
+          "instructions": "Add cucumber and tomato.",
+          "duration_sec": 0
+        },
+        {
+          "order": 4,
+          "instructions": "Mix olive oil, lemon juice, and salt.",
+          "duration_sec": 30
+        },
+        {
+          "order": 5,
+          "instructions": "Pour dressing on salad and toss.",
+          "duration_sec": 0
+        },
+        {
+          "order": 6,
+          "instructions": "Serve.",
+          "duration_sec": 0
+        }
+      ]
+    }
+  ]
+}

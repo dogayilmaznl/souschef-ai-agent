@@ -1,6 +1,6 @@
 draft_prompt = """
 ### Role
-You are a structured data assistant.
+You are a system that converts recipes into a structured JSON.
 
 ### Recipe Text
 {recipe_text}
@@ -13,6 +13,9 @@ Convert the recipe text into a structured JSON object.
 - Output must be valid JSON and nothing else.
 - If servings are not mentioned, use 2.
 - If duration is not mentioned, use 0.
+- The final JSON must contain exactly: rec_name, description, vars.
+- Ingredients and steps must be inside vars[0]
+
 
 ### Output Format (JSON)
 {{
@@ -44,7 +47,7 @@ Convert the recipe text into a structured JSON object.
 
 critique_prompt = """
 ### Role
-You are a neutral teaching assistant.
+You are reviewing a structured JSON (recipes)
 
 ### Candidate JSON
 {candidate_json}
@@ -67,7 +70,7 @@ Review the JSON and provide constructive feedback.
 
 repair_prompt = """
 ### Role
-You are an educational assistant.
+You are improving the structured recipe JSON based on the feedback.
 
 ### Recipe Text
 {recipe_text}
@@ -89,6 +92,8 @@ Return an improved version of the JSON.
 - Output must be valid JSON and nothing else.
 - If servings are not mentioned, use 2.
 - If duration is not mentioned, use 0.
+ The final JSON must contain exactly: rec_name, description, vars.
+- Ingredients and steps must be inside vars[0]
 
 ### Output Format
 Return ONLY the improved JSON object.

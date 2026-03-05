@@ -30,7 +30,7 @@ for path in files:
 
     out_path = "outputs/results/" + path.split("/")[-1].replace(".txt", ".json")
     out = open(out_path, "w")
-    json.dump(final_recipe.model_dump(), out)
+    json.dump(final_recipe.model_dump(), out, indent=2)
     out.close()
 
     print("saved to:", out_path)

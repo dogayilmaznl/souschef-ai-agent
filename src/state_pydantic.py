@@ -4,7 +4,7 @@ from pydantic import BaseModel
 
 class IngredientComponent(BaseModel):
     name: str
-    quantity: str | int
+    quantity: str | int | None
     unit: str
     notes: str
 
@@ -16,7 +16,7 @@ class Step(BaseModel):
 
 
 class RecipeVar(BaseModel):
-    var_name: str
+    var_name: str = "Default"
     servings: int
     ingredients: List[IngredientComponent]
     steps: List[Step]
